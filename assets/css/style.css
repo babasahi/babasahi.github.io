@@ -244,6 +244,15 @@ html[dir="rtl"] .project__h3-note {
   color: var(--accent-ink);
 }
 
+.btn--icon {
+  padding: 11px;
+}
+
+.btn--icon svg {
+  width: 18px;
+  height: 18px;
+}
+
 .btn:hover {
   border-color: var(--accent);
 }
