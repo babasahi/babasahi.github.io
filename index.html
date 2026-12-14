@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233350ff'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
@@ -20,22 +20,23 @@
   <div class="wrap">
     <a class="nav__name" href="#top">Babe Saleh Dahi</a>
     <ul class="nav__links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#work" data-ar="الأعمال">Work</a></li>
+      <li><a href="#about" data-ar="نبذة">About</a></li>
+      <li><a href="#contact" data-ar="تواصل">Contact</a></li>
+      <li><button id="lang-toggle" type="button" data-ar="English">عربي</button></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <span class="hero__kicker">Available for freelance &amp; full-time work</span>
-    <h1>Flutter developer building real products for real markets.</h1>
-    <p class="hero__tagline">Four years shipping production apps for clients across Saudi Arabia and the Gulf — court and class booking, tournament platforms, expense management, and a telehealth product I built end-to-end, backend included.</p>
+    <span class="hero__kicker" data-ar="متاح للعمل الحر والعمل الدائم">Available for freelance &amp; full-time work</span>
+    <h1 data-ar="مطوّر فلاتر يبني منتجات حقيقية لأسواق حقيقية.">Flutter developer building real products for real markets.</h1>
+    <p class="hero__tagline" data-ar="أربع سنوات من بناء تطبيقات إنتاجية لعملاء في السعودية ودول الخليج — حجز الملاعب والحصص، منصات البطولات، إدارة المصاريف، ومنصة علاج نفسي بنيتها بالكامل من الواجهة إلى الخادم.">Four years shipping production apps for clients across Saudi Arabia and the Gulf — court and class booking, tournament platforms, expense management, and a telehealth product I built end-to-end, backend included.</p>
     <div class="hero__cta">
       <a class="btn btn--primary" href="mailto:babesalehmahfoud@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
-        Email me
+        <span data-ar="راسلني بالبريد">Email me</span>
       </a>
       <a class="btn" href="https://www.linkedin.com/in/babasahi/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 11v5"/></svg>
@@ -56,14 +57,14 @@
 <section class="about" id="about">
   <div class="wrap about__grid">
     <div>
-      <p>I'm a mobile developer based in Mauritania. Over the last four years I've shipped eight apps to the App Store and Google Play, most of them production systems for Gulf-region startups: booking engines, payment flows, white-labeled apps running two brands off one codebase, and an AI-assisted expense tool.</p>
-      <p>My favorite work is Estaraht, a telehealth platform I built end-to-end — mobile apps, backend, and admin dashboard — because I like owning a feature from the database schema up to the pixel.</p>
+      <p data-ar="أنا مطوّر تطبيقات جوال مقيم في موريتانيا. خلال السنوات الأربع الماضية أطلقت ثمانية تطبيقات على آب ستور وجوجل بلاي، معظمها أنظمة إنتاجية لشركات ناشئة في الخليج: محركات حجز، مسارات دفع، تطبيقات بعلامتين تجاريتين من قاعدة كود واحدة، وأداة مصاريف مدعومة بالذكاء الاصطناعي.">I'm a mobile developer based in Mauritania. Over the last four years I've shipped eight apps to the App Store and Google Play, most of them production systems for Gulf-region startups: booking engines, payment flows, white-labeled apps running two brands off one codebase, and an AI-assisted expense tool.</p>
+      <p data-ar="عملي المفضّل هو استرحت، منصة علاج نفسي بنيتها من الألف إلى الياء — تطبيقات الجوال، الخادم، ولوحة التحكم — لأنني أحب امتلاك الميزة كاملة من قاعدة البيانات إلى آخر بكسل.">My favorite work is Estaraht, a telehealth platform I built end-to-end — mobile apps, backend, and admin dashboard — because I like owning a feature from the database schema up to the pixel.</p>
     </div>
     <div class="stats">
-      <div class="stat"><div class="stat__num">8</div><div class="stat__label">apps shipped</div></div>
-      <div class="stat"><div class="stat__num">4</div><div class="stat__label">years in Flutter</div></div>
-      <div class="stat"><div class="stat__num">1</div><div class="stat__label">full-stack platform owned solo</div></div>
-      <div class="stat"><div class="stat__num">3</div><div class="stat__label">white-labeled multi-brand apps</div></div>
+      <div class="stat"><div class="stat__num">8</div><div class="stat__label" data-ar="تطبيقات منشورة">apps shipped</div></div>
+      <div class="stat"><div class="stat__num">4</div><div class="stat__label" data-ar="سنوات في فلاتر">years in Flutter</div></div>
+      <div class="stat"><div class="stat__num">1</div><div class="stat__label" data-ar="منصة متكاملة بنيتها وحدي">full-stack platform owned solo</div></div>
+      <div class="stat"><div class="stat__num">3</div><div class="stat__label" data-ar="تطبيقات متعددة العلامات التجارية">white-labeled multi-brand apps</div></div>
     </div>
   </div>
 </section>
@@ -71,23 +72,23 @@
 <section class="flagship" id="work">
   <div class="wrap">
     <div class="section-head">
-      <div class="section-head__eyebrow">Flagship</div>
-      <h2>The one I'm proudest of</h2>
+      <div class="section-head__eyebrow" data-ar="الأبرز">Flagship</div>
+      <h2 data-ar="العمل الذي أفتخر به أكثر">The one I'm proudest of</h2>
     </div>
     <div class="flagship__card">
-      <span class="flagship__badge">Full-stack, built solo</span>
-      <h3>Estaraht — telehealth, end to end</h3>
-      <p class="flagship__tagline">Private online therapy: booked, paid video sessions between patients and therapists.</p>
-      <p class="flagship__desc">Estaraht connects patients with therapists for scheduled, paid video-consultation sessions. I built the whole stack myself: a Flutter app shipping as separate doctor and patient apps from one codebase, an Express + Supabase backend handling auth, scheduling, chat and payments, and a React admin dashboard — with real-time video over Agora and payment support for both Stripe and Bankily, Mauritania's mobile-money rail.</p>
+      <span class="flagship__badge" data-ar="متكامل، بُني بالكامل بمفردي">Full-stack, built solo</span>
+      <h3 data-ar="استرحت — علاج نفسي من الألف إلى الياء">Estaraht — telehealth, end to end</h3>
+      <p class="flagship__tagline" data-ar="علاج نفسي خاص عبر الفيديو: جلسات محجوزة ومدفوعة بين المرضى والمعالجين.">Private online therapy: booked, paid video sessions between patients and therapists.</p>
+      <p class="flagship__desc" data-ar="يربط استرحت المرضى بالمعالجين لجلسات استشارة مدفوعة عبر الفيديو. بنيت المنظومة كاملة بنفسي: تطبيق فلاتر يصدر كتطبيقين منفصلين للطبيب والمريض من قاعدة كود واحدة، وخادم Express مع Supabase يدير المصادقة والجدولة والدفع، ولوحة تحكم بـ React — مع فيديو مباشر عبر Agora ودعم للدفع عبر Stripe وبنكيلي، وسيلة الدفع عبر الهاتف في موريتانيا.">Estaraht connects patients with therapists for scheduled, paid video-consultation sessions. I built the whole stack myself: a Flutter app shipping as separate doctor and patient apps from one codebase, an Express + Supabase backend handling auth, scheduling, chat and payments, and a React admin dashboard — with real-time video over Agora and payment support for both Stripe and Bankily, Mauritania's mobile-money rail.</p>
       <div class="flagship__scope">
-        <span class="chip">Flutter · GetX</span>
+        <span class="chip" data-ar="فلاتر · GetX">Flutter · GetX</span>
         <span class="chip">Express + Supabase</span>
-        <span class="chip">React admin dashboard</span>
-        <span class="chip">Agora real-time video</span>
-        <span class="chip">Stripe + Bankily payments</span>
-        <span class="chip">Dual doctor/patient apps</span>
+        <span class="chip" data-ar="لوحة تحكم React">React admin dashboard</span>
+        <span class="chip" data-ar="فيديو مباشر عبر Agora">Agora real-time video</span>
+        <span class="chip" data-ar="دفع عبر Stripe وبنكيلي">Stripe + Bankily payments</span>
+        <span class="chip" data-ar="تطبيقا طبيب ومريض منفصلان">Dual doctor/patient apps</span>
       </div>
-      <p class="hard"><strong>The hard part:</strong> keeping video calls alive on weak connections. A library update quietly removed the fallback-to-audio API I relied on, so I pinned an exact SDK version and kept the degraded-network handling working by hand.</p>
+      <p class="hard"><strong data-ar="الجزء الصعب:">The hard part:</strong> <span data-ar="الحفاظ على استقرار مكالمات الفيديو في الاتصال الضعيف. تحديث إحدى المكتبات أزال بصمت واجهة التراجع إلى الصوت التي كنت أعتمد عليها، فثبّتُ نسخة محددة من SDK وحافظت على معالجة الشبكة الضعيفة يدويًا.">keeping video calls alive on weak connections. A library update quietly removed the fallback-to-audio API I relied on, so I pinned an exact SDK version and kept the degraded-network handling working by hand.</span></p>
       <div class="shots">
         <img src="assets/img/estaraht/est-2.jpg" alt="Estaraht booked session screen" loading="lazy" />
         <img src="assets/img/estaraht/est-1.png" alt="Estaraht session time picker" loading="lazy" />
@@ -95,12 +96,12 @@
       </div>
       <div class="store-links">
         <a class="store-badge" href="https://apps.apple.com/app/id6762157469" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-          App Store
+          <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+          <span class="store-badge__text"><span class="store-badge__eyebrow" data-ar="تحميل من">Download on the</span><span class="store-badge__name">App Store</span></span>
         </a>
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.owldots.estarhtapppro.patient" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19l17-9.5-17-9.5z"/></svg>
-          Google Play
+          <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+          <span class="store-badge__text"><span class="store-badge__eyebrow" data-ar="احصل عليه من">GET IT ON</span><span class="store-badge__name">Google Play</span></span>
         </a>
       </div>
     </div>
@@ -110,8 +111,8 @@
 <section class="projects">
   <div class="wrap">
     <div class="section-head">
-      <div class="section-head__eyebrow">Also shipped</div>
-      <h2>Seven more, live in the stores</h2>
+      <div class="section-head__eyebrow" data-ar="أعمال أخرى">Also shipped</div>
+      <h2 data-ar="سبعة تطبيقات أخرى منشورة في المتاجر">Seven more, live in the stores</h2>
     </div>
     <div class="project-grid">
 
@@ -119,14 +120,20 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/4s/4s-icon.png" alt="" />
-            <div><h3>4s</h3><p class="project__tagline">Padel &amp; tennis court booking, Saudi Arabia</p></div>
+            <div><h3>4s</h3><p class="project__tagline" data-ar="حجز ملاعب التنس والبادل، السعودية">Padel &amp; tennis court booking, Saudi Arabia</p></div>
           </div>
-          <p class="project__desc">Members book courts, coaches and training packages across branches, pay by card or installments, and manage bookings — bilingual and RTL-ready.</p>
+          <p class="project__desc" data-ar="يحجز الأعضاء الملاعب والمدربين وباقات التدريب عبر الفروع، ويدفعون بالبطاقة أو بالتقسيط، ويديرون حجوزاتهم — بواجهة ثنائية اللغة تدعم الاتجاه من اليمين لليسار.">Members book courts, coaches and training packages across branches, pay by card or installments, and manage bookings — bilingual and RTL-ready.</p>
           <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">go_router</span><span class="tag">Moyasar + Tabby</span><span class="tag">Firebase</span></div>
-          <p class="hard"><strong>Hard part:</strong> built a full offline "mock mode" so the whole booking and payment flow demos without touching the live backend, then kept two parallel test suites (126 + 158 tests) in sync across both.</p>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="بنيت وضع عمل دون اتصال كامل بحيث يُعرض تدفق الحجز والدفع بالكامل دون لمس الخادم الفعلي، ثم حافظت على مجموعتي اختبار متوازيتين (126 + 158 اختبارًا) متزامنتين عبر الوضعين.">built a full offline "mock mode" so the whole booking and payment flow demos without touching the live backend, then kept two parallel test suites (126 + 158 tests) in sync across both.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/4s/id6831570677" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=sa.elham.app4s" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/4s/id6831570677" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.elham.app4s" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots">
@@ -140,14 +147,20 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/courta/courta-icon.png" alt="" />
-            <div><h3>Courta</h3><p class="project__tagline">Multi-sport facility booking, same engine as 4s</p></div>
+            <div><h3>Courta</h3><p class="project__tagline" data-ar="حجز منشآت رياضية متعددة، بنفس محرك 4s">Multi-sport facility booking, same engine as 4s</p></div>
           </div>
-          <p class="project__desc">Books tennis, padel and Pilates sessions for a different club brand — same architecture as 4s, its own pricing rules, coach scheduling and payment flow.</p>
+          <p class="project__desc" data-ar="يحجز التنس والبادل والبيلاتس لعلامة تجارية مختلفة لنفس النادي — نفس البنية المعمارية لـ4s، لكن بقواعد تسعير وجدولة مدربين ومسار دفع خاص به.">Books tennis, padel and Pilates sessions for a different club brand — same architecture as 4s, its own pricing rules, coach scheduling and payment flow.</p>
           <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">Moyasar</span><span class="tag">Firebase</span></div>
-          <p class="hard"><strong>Hard part:</strong> tracked down a pricing bug where time-slot prices collapsed into one map and silently kept only the last slot's price — fixed by keying price on time and duration together.</p>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="تتبعت خللاً في التسعير حيث كانت أسعار الفترات الزمنية تنهار في خريطة واحدة وتحتفظ فقط بسعر آخر فترة بصمت — أصلحته بربط السعر بالوقت والمدة معًا.">tracked down a pricing bug where time-slot prices collapsed into one map and silently kept only the last slot's price — fixed by keying price on time and duration together.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/courta/id6764153470" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=sa.courta.elham" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/courta/id6764153470" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.courta.elham" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots">
@@ -161,14 +174,20 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/fares/fares-icon.png" alt="" />
-            <div><h3>Fares Academy</h3><p class="project__tagline">Bookings &amp; payments for a multi-sport academy</p></div>
+            <div><h3 data-ar="أكاديمية فارس">Fares Academy</h3><p class="project__tagline" data-ar="حجز ودفع لأكاديمية رياضية متعددة الألعاب">Bookings &amp; payments for a multi-sport academy</p></div>
           </div>
-          <p class="project__desc">Trainees and parents book stadiums, coaches and classes — football, swimming, taekwondo, gymnastics and more — and manage subscriptions with add-ons and freezes.</p>
+          <p class="project__desc" data-ar="يحجز المتدربون وأولياء الأمور الملاعب والمدربين والحصص — كرة القدم، السباحة، التايكواندو، الجمباز وغيرها — ويديرون اشتراكاتهم مع الإضافات وفترات التجميد.">Trainees and parents book stadiums, coaches and classes — football, swimming, taekwondo, gymnastics and more — and manage subscriptions with add-ons and freezes.</p>
           <div class="tags"><span class="tag">Flutter</span><span class="tag">Provider</span><span class="tag">Tap Checkout</span><span class="tag">Apple Pay</span><span class="tag">Firebase</span></div>
-          <p class="hard"><strong>Hard part:</strong> migrated reservation payments off a legacy redirect gateway onto an SDK checkout under a hard launch deadline, adding a reconciliation flag every screen checks before trusting a payment's final status.</p>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="رحّلت مدفوعات الحجز من بوابة توجيه قديمة إلى دفع عبر SDK تحت ضغط موعد إطلاق صارم، مع إضافة علامة تسوية يتحقق منها كل شاشة قبل الوثوق بالحالة النهائية للدفع.">migrated reservation payments off a legacy redirect gateway onto an SDK checkout under a hard launch deadline, adding a reconciliation flag every screen checks before trusting a payment's final status.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D8%A7%D8%B1%D8%B3/id6479948383" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.molhem.farestrainee" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D8%A7%D8%B1%D8%B3/id6479948383" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=com.molhem.farestrainee" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots">
@@ -182,14 +201,17 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/rankboard/rankboard-icon.png" alt="" />
-            <div><h3>Rankboard</h3><p class="project__tagline">A weekly restaurant leaderboard for Riyadh</p></div>
+            <div><h3>Rankboard</h3><p class="project__tagline" data-ar="لوحة ترتيب أسبوعية للمطاعم في الرياض">A weekly restaurant leaderboard for Riyadh</p></div>
           </div>
-          <p class="project__desc">Head-to-head restaurant votes turn into an Elo-style weekly leaderboard — "the Drop," every Thursday — with friends, taste-match comparisons and owner dashboards.</p>
+          <p class="project__desc" data-ar="تتحول أصوات المقارنة المباشرة بين المطاعم إلى لوحة ترتيب أسبوعية بنظام يشبه إيلو — تُنشر كل خميس — مع الأصدقاء ومقارنات التوافق في الذوق ولوحات لأصحاب المطاعم.">Head-to-head restaurant votes turn into an Elo-style weekly leaderboard — "the Drop," every Thursday — with friends, taste-match comparisons and owner dashboards.</p>
           <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">Phone/OTP auth</span><span class="tag">Maestro-tested</span></div>
-          <p class="hard"><strong>Hard part:</strong> testing a bilingual app meant giving up on selecting UI by visible text — every interactive element got an opt-in accessibility ID so automated tests run in both English and Arabic.</p>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="اختبار تطبيق ثنائي اللغة يعني التخلي عن اختيار العناصر بالنص الظاهر — كل عنصر تفاعلي حصل على معرّف إتاحة اختياري ليعمل الاختبار الآلي بالعربية والإنجليزية معًا.">testing a bilingual app meant giving up on selecting UI by visible text — every interactive element got an opt-in accessibility ID so automated tests run in both English and Arabic.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/rankboard/id6837740168" target="_blank" rel="noopener">App Store</a>
-            <span class="tag" style="align-self:center">iOS only</span>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/rankboard/id6837740168" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <span class="tag" style="align-self:center" data-ar="لنظام iOS فقط">iOS only</span>
           </div>
         </div>
         <div class="project__shots">
@@ -202,15 +224,21 @@
       <article class="project">
         <div>
           <div class="project__head">
-            <div class="project__icon project__icon--fallback" style="background:#1c1b1a;color:#d8b473">N</div>
-            <div><h3>Nomad Circle</h3><p class="project__tagline">Concierge app for a Saudi experiences club</p></div>
+            <img class="project__icon" src="assets/img/nomad/nomad-icon.png" alt="" />
+            <div><h3>Nomad Circle</h3><p class="project__tagline" data-ar="تطبيق كونسيرج لنادي تجارب سعودي">Concierge app for a Saudi experiences club</p></div>
           </div>
-          <p class="project__desc">Members browse curated experiences and request bookings through a human concierge instead of instant confirmation, track membership, and save favorites — passwordless sign-in by emailed code.</p>
+          <p class="project__desc" data-ar="يتصفح الأعضاء تجارب مختارة بعناية ويطلبون الحجز عبر كونسيرج بشري بدلاً من التأكيد الفوري، ويتابعون عضويتهم ويحفظون المفضلة — تسجيل دخول بلا كلمة مرور عبر رمز بريدي.">Members browse curated experiences and request bookings through a human concierge instead of instant confirmation, track membership, and save favorites — passwordless sign-in by emailed code.</p>
           <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">go_router</span><span class="tag">Passwordless auth</span></div>
-          <p class="hard"><strong>Hard part:</strong> built against a backend that was still moving — reconciling my own booking-status model with the simpler one the real API shipped, and isolating mocks per-feature instead of behind one global flag.</p>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="بنيت التطبيق مقابل خادم ما زال يتغير — طابقت بين نموذج حالة الحجز الخاص بي والنموذج الأبسط الذي أطلقه الخادم الفعلي، وعزلت المحاكاة لكل ميزة على حدة بدلاً من علامة واحدة عامة.">built against a backend that was still moving — reconciling my own booking-status model with the simpler one the real API shipped, and isolating mocks per-feature instead of behind one global flag.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/nomad-circle/id6812338155" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.elham.nomad" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/nomad-circle/id6812338155" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=com.elham.nomad" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots">
@@ -223,14 +251,20 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/ohdah/ohdah-icon.png" alt="" style="object-fit:contain;padding:6px;background:#fff" />
-            <div><h3>Ohdah <span style="font-weight:400;color:var(--ink-faint)">(عهدة)</span></h3><p class="project__tagline">Petty-cash management with AI receipt scanning</p></div>
+            <div><h3><span data-ar="عهدة">Ohdah</span> <span class="project__h3-note" style="font-weight:400;color:var(--ink-faint)">(عهدة)</span></h3><p class="project__tagline" data-ar="إدارة العُهد المالية بمسح ذكي للفواتير">Petty-cash management with AI receipt scanning</p></div>
           </div>
-          <p class="project__desc">Employees photograph or upload receipts; AI extracts vendor, amount, VAT and date for them to confirm before it goes for approval. Ships as two separately-branded apps from one codebase, with biometric login.</p>
-          <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">White-label flavors</span><span class="tag">AI extraction</span><span class="tag">Biometrics</span></div>
-          <p class="hard"><strong>Hard part:</strong> designed the async extraction flow itself — upload, poll, confirm, retry on low-confidence reads — plus a two-brand design-token system so both apps ship distinct colors and logos from one build.</p>
+          <p class="project__desc" data-ar="يصوّر الموظفون الفواتير أو يرفعونها، ويستخرج الذكاء الاصطناعي المورد والمبلغ والضريبة والتاريخ ليؤكدوها قبل إرسالها للموافقة. يصدر كتطبيقين بعلامتين تجاريتين منفصلتين من قاعدة كود واحدة، مع دخول ببصمة الوجه أو الإصبع.">Employees photograph or upload receipts; AI extracts vendor, amount, VAT and date for them to confirm before it goes for approval. Ships as two separately-branded apps from one codebase, with biometric login.</p>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag" data-ar="نكهات متعددة العلامات">White-label flavors</span><span class="tag" data-ar="استخراج بالذكاء الاصطناعي">AI extraction</span><span class="tag" data-ar="القياسات الحيوية">Biometrics</span></div>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="صممت تدفق الاستخراج غير المتزامن بنفسي — رفع، استعلام، تأكيد، وإعادة محاولة عند ضعف دقة القراءة — إضافة إلى نظام ألوان وتصميم ثنائي العلامة بحيث يصدر التطبيقان بألوان وشعارات مختلفة من بناء واحد.">designed the async extraction flow itself — upload, poll, confirm, retry on low-confidence reads — plus a two-brand design-token system so both apps ship distinct colors and logos from one build.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/%D8%B9%D9%87%D8%AF%D8%A9/id6780450806" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=sa.elham.ohdah" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/%D8%B9%D9%87%D8%AF%D8%A9/id6780450806" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.elham.ohdah" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots">
@@ -244,14 +278,20 @@
         <div>
           <div class="project__head">
             <img class="project__icon" src="assets/img/flex/flex-icon.png" alt="" />
-            <div><h3>Flex</h3><p class="project__tagline">Tournament registration for racket-sport players</p></div>
+            <div><h3>Flex</h3><p class="project__tagline" data-ar="تسجيل البطولات للاعبي رياضات المضرب">Tournament registration for racket-sport players</p></div>
           </div>
-          <p class="project__desc">Players register for padel and tennis tournaments, pay entry fees and track rankings. The same codebase also powers the Saudi Padel Federation's own branded app.</p>
-          <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">Moyasar</span><span class="tag">White-label flavors</span></div>
-          <p class="hard"><strong>Hard part:</strong> one config class switches everything per brand — name, logo, colors, API, even which tab a feature lives on — so two separately-published apps ship from a single codebase and CI pipeline.</p>
+          <p class="project__desc" data-ar="يسجّل اللاعبون في بطولات البادل والتنس، ويدفعون رسوم الاشتراك، ويتابعون ترتيبهم. نفس قاعدة الكود تشغّل أيضًا تطبيق الاتحاد السعودي للبادل الرسمي بعلامته الخاصة.">Players register for padel and tennis tournaments, pay entry fees and track rankings. The same codebase also powers the Saudi Padel Federation's own branded app.</p>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">Moyasar</span><span class="tag" data-ar="نكهات متعددة العلامات">White-label flavors</span></div>
+          <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="فئة إعداد واحدة تبدّل كل شيء حسب العلامة التجارية — الاسم، الشعار، الألوان، الخادم، وحتى أي تبويب تظهر فيه كل ميزة — بحيث يصدر تطبيقان منشوران بشكل منفصل من قاعدة كود واحدة وخط إنتاج واحد.">one config class switches everything per brand — name, logo, colors, API, even which tab a feature lives on — so two separately-published apps ship from a single codebase and CI pipeline.</span></p>
           <div class="store-links">
-            <a class="store-badge" href="https://apps.apple.com/us/app/flex-app/id6761664557" target="_blank" rel="noopener">App Store</a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=app.theflex.flex" target="_blank" rel="noopener">Google Play</a>
+            <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/flex-app/id6761664557" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
+              <span class="store-badge__name">App Store</span>
+            </a>
+            <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=app.theflex.flex" target="_blank" rel="noopener">
+              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
+              <span class="store-badge__name">Google Play</span>
+            </a>
           </div>
         </div>
         <div class="project__shots project__shots--icon">
@@ -266,8 +306,8 @@
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Let's build something.</h2>
-    <p>Open to freelance projects and full-time roles — Flutter, Firebase/Supabase backends, and the occasional full-stack build when I get to own the whole thing.</p>
+    <h2 data-ar="لنصنع شيئًا معًا.">Let's build something.</h2>
+    <p data-ar="متاح لمشاريع العمل الحر والوظائف الدائمة — فلاتر، خوادم Firebase/Supabase، وأحيانًا مشروع متكامل حين تسنح لي فرصة امتلاكه بالكامل.">Open to freelance projects and full-time roles — Flutter, Firebase/Supabase backends, and the occasional full-stack build when I get to own the whole thing.</p>
     <div class="hero__cta">
       <a class="btn btn--primary" href="mailto:babesalehmahfoud@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
@@ -281,8 +321,33 @@
 </section>
 
 <footer>
-  <div class="wrap">Babe Saleh Dahi · Mauritania</div>
+  <div class="wrap" data-ar="بابي صالح دحي · موريتانيا">Babe Saleh Dahi · Mauritania</div>
 </footer>
+
+<script>
+(function () {
+  var toggle = document.getElementById('lang-toggle');
+  var nodes = document.querySelectorAll('[data-ar]');
+  var isAr = localStorage.getItem('site-lang') === 'ar';
+
+  function apply() {
+    document.documentElement.lang = isAr ? 'ar' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    nodes.forEach(function (el) {
+      if (!el.dataset.enOrig) el.dataset.enOrig = el.textContent;
+      el.textContent = isAr ? el.dataset.ar : el.dataset.enOrig;
+    });
+  }
+
+  toggle.addEventListener('click', function () {
+    isAr = !isAr;
+    localStorage.setItem('site-lang', isAr ? 'ar' : 'en');
+    apply();
+  });
+
+  apply();
+})();
+</script>
 
 </body>
 </html>

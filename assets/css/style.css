@@ -112,6 +112,49 @@ p {
   color: var(--accent);
 }
 
+#lang-toggle {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 5px 14px;
+  cursor: pointer;
+}
+
+#lang-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- Arabic / RTL ---------- */
+
+html[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", var(--font-body);
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .nav__name,
+html[dir="rtl"] .store-badge__name,
+html[dir="rtl"] .stat__num,
+html[dir="rtl"] #lang-toggle {
+  font-family: "IBM Plex Sans Arabic", var(--font-display);
+}
+
+html[dir="rtl"] .hard {
+  border-left: none;
+  border-right: 3px solid var(--accent);
+  padding: 4px 16px 4px 0;
+}
+
+html[dir="rtl"] .project__h3-note {
+  display: none;
+}
+
 /* ---------- hero ---------- */
 
 .hero {
@@ -351,25 +394,55 @@ p {
 .store-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 16px;
-  border-radius: 100px;
-  border: 1px solid var(--border);
-  background: var(--surface);
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #111;
+  background: #111;
   text-decoration: none;
-  color: var(--ink);
-  font-size: 0.88rem;
-  font-weight: 600;
+  color: #fff;
 }
 
 .store-badge:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  opacity: 0.85;
 }
 
-.store-badge svg {
-  width: 14px;
-  height: 14px;
+.store-badge__icon {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.store-badge__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.store-badge__eyebrow {
+  font-size: 0.58rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.store-badge__name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.store-badge--sm {
+  padding: 7px 12px;
+}
+
+.store-badge--sm .store-badge__icon {
+  width: 18px;
+  height: 18px;
+}
+
+.store-badge--sm .store-badge__name {
+  font-size: 0.85rem;
 }
 
 /* ---------- project grid ---------- */
