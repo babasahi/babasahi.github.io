@@ -2,6 +2,10 @@
   'use strict';
 
   var toggle = document.getElementById('lang-toggle');
+
+  // Static language URLs are authoritative and work without JavaScript.
+  // Retain the legacy button path for visitors with an older cached page.
+  if (!toggle || toggle.tagName === 'A') return;
   var translations = [
     { selector: '[data-ar]', property: 'textContent', dataKey: 'ar' },
     { selector: '[data-ar-alt]', attribute: 'alt', dataKey: 'arAlt' },
