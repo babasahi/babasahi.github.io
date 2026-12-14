@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233350ff'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
@@ -96,12 +96,10 @@
       </div>
       <div class="store-links">
         <a class="store-badge" href="https://apps.apple.com/app/id6762157469" target="_blank" rel="noopener">
-          <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-          <span class="store-badge__text"><span class="store-badge__eyebrow" data-ar="تحميل من">Download on the</span><span class="store-badge__name">App Store</span></span>
+          <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
         </a>
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.owldots.estarhtapppro.patient" target="_blank" rel="noopener">
-          <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-          <span class="store-badge__text"><span class="store-badge__eyebrow" data-ar="احصل عليه من">GET IT ON</span><span class="store-badge__name">Google Play</span></span>
+          <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
         </a>
       </div>
     </div>
@@ -127,12 +125,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="بنيت وضع عمل دون اتصال كامل بحيث يُعرض تدفق الحجز والدفع بالكامل دون لمس الخادم الفعلي، ثم حافظت على مجموعتي اختبار متوازيتين (126 + 158 اختبارًا) متزامنتين عبر الوضعين.">built a full offline "mock mode" so the whole booking and payment flow demos without touching the live backend, then kept two parallel test suites (126 + 158 tests) in sync across both.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/4s/id6831570677" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.elham.app4s" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -154,12 +150,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="تتبعت خللاً في التسعير حيث كانت أسعار الفترات الزمنية تنهار في خريطة واحدة وتحتفظ فقط بسعر آخر فترة بصمت — أصلحته بربط السعر بالوقت والمدة معًا.">tracked down a pricing bug where time-slot prices collapsed into one map and silently kept only the last slot's price — fixed by keying price on time and duration together.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/courta/id6764153470" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.courta.elham" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -181,12 +175,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="رحّلت مدفوعات الحجز من بوابة توجيه قديمة إلى دفع عبر SDK تحت ضغط موعد إطلاق صارم، مع إضافة علامة تسوية يتحقق منها كل شاشة قبل الوثوق بالحالة النهائية للدفع.">migrated reservation payments off a legacy redirect gateway onto an SDK checkout under a hard launch deadline, adding a reconciliation flag every screen checks before trusting a payment's final status.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D8%A7%D8%B1%D8%B3/id6479948383" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=com.molhem.farestrainee" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -208,8 +200,7 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="اختبار تطبيق ثنائي اللغة يعني التخلي عن اختيار العناصر بالنص الظاهر — كل عنصر تفاعلي حصل على معرّف إتاحة اختياري ليعمل الاختبار الآلي بالعربية والإنجليزية معًا.">testing a bilingual app meant giving up on selecting UI by visible text — every interactive element got an opt-in accessibility ID so automated tests run in both English and Arabic.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/rankboard/id6837740168" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <span class="tag" style="align-self:center" data-ar="لنظام iOS فقط">iOS only</span>
           </div>
@@ -232,12 +223,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="بنيت التطبيق مقابل خادم ما زال يتغير — طابقت بين نموذج حالة الحجز الخاص بي والنموذج الأبسط الذي أطلقه الخادم الفعلي، وعزلت المحاكاة لكل ميزة على حدة بدلاً من علامة واحدة عامة.">built against a backend that was still moving — reconciling my own booking-status model with the simpler one the real API shipped, and isolating mocks per-feature instead of behind one global flag.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/nomad-circle/id6812338155" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=com.elham.nomad" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -258,12 +247,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="صممت تدفق الاستخراج غير المتزامن بنفسي — رفع، استعلام، تأكيد، وإعادة محاولة عند ضعف دقة القراءة — إضافة إلى نظام ألوان وتصميم ثنائي العلامة بحيث يصدر التطبيقان بألوان وشعارات مختلفة من بناء واحد.">designed the async extraction flow itself — upload, poll, confirm, retry on low-confidence reads — plus a two-brand design-token system so both apps ship distinct colors and logos from one build.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/%D8%B9%D9%87%D8%AF%D8%A9/id6780450806" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=sa.elham.ohdah" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -285,12 +272,10 @@
           <p class="hard"><strong data-ar="الجزء الصعب:">Hard part:</strong> <span data-ar="فئة إعداد واحدة تبدّل كل شيء حسب العلامة التجارية — الاسم، الشعار، الألوان، الخادم، وحتى أي تبويب تظهر فيه كل ميزة — بحيث يصدر تطبيقان منشوران بشكل منفصل من قاعدة كود واحدة وخط إنتاج واحد.">one config class switches everything per brand — name, logo, colors, API, even which tab a feature lives on — so two separately-published apps ship from a single codebase and CI pipeline.</span></p>
           <div class="store-links">
             <a class="store-badge store-badge--sm" href="https://apps.apple.com/us/app/flex-app/id6761664557" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2c.3 1.4-.2 2.8-1 3.8-.9 1-2.3 1.8-3.6 1.7-.2-1.3.4-2.7 1.2-3.6.9-1 2.4-1.8 3.4-1.9zM20.7 17c-.6 1.3-.9 1.9-1.6 3-1 1.5-2.5 3.4-4.3 3.4-1.6 0-2-1-4.1-1s-2.6 1-4.2 1.1c-1.7.1-3-1.6-4-3.1-2.7-4-3-8.7-1.3-11.2 1.2-1.8 3-2.8 4.8-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.6 0 3.3.9 4.5 2.4-4 2.2-3.3 7.9 1.4 8.2z"/></svg>
-              <span class="store-badge__name">App Store</span>
+              <img class="store-badge__img" src="assets/img/badges/app-store-badge.svg" alt="Download on the App Store" loading="lazy" />
             </a>
             <a class="store-badge store-badge--sm" href="https://play.google.com/store/apps/details?id=app.theflex.flex" target="_blank" rel="noopener">
-              <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#00E07A" d="M4 2.7v18.6a1 1 0 0 0 1.53.85l15.7-9.3a1 1 0 0 0 0-1.7L5.53 1.85A1 1 0 0 0 4 2.7z"/></svg>
-              <span class="store-badge__name">Google Play</span>
+              <img class="store-badge__img js-play-badge" src="assets/img/badges/google-play-badge-en.png" data-ar-src="assets/img/badges/google-play-badge-ar.png" alt="Get it on Google Play" loading="lazy" />
             </a>
           </div>
         </div>
@@ -328,6 +313,7 @@
 (function () {
   var toggle = document.getElementById('lang-toggle');
   var nodes = document.querySelectorAll('[data-ar]');
+  var playBadges = document.querySelectorAll('.js-play-badge');
   var isAr = localStorage.getItem('site-lang') === 'ar';
 
   function apply() {
@@ -336,6 +322,10 @@
     nodes.forEach(function (el) {
       if (!el.dataset.enOrig) el.dataset.enOrig = el.textContent;
       el.textContent = isAr ? el.dataset.ar : el.dataset.enOrig;
+    });
+    playBadges.forEach(function (img) {
+      if (!img.dataset.enSrc) img.dataset.enSrc = img.src;
+      img.src = isAr ? img.dataset.arSrc : img.dataset.enSrc;
     });
   }
 

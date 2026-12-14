@@ -1,5 +1,29 @@
 /* Layout idea: single-column editorial scroll — hero, about/stats, flagship case study, project grid, contact. Single committed light theme (no dark mode). */
 
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("../fonts/thmanyahsans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("../fonts/thmanyahsans-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("../fonts/thmanyahsans-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #faf8f4;
   --surface: #ffffff;
@@ -132,17 +156,17 @@ p {
 /* ---------- Arabic / RTL ---------- */
 
 html[dir="rtl"] body {
-  font-family: "IBM Plex Sans Arabic", var(--font-body);
+  font-family: "Thmanyah Sans", var(--font-body);
 }
 
 html[dir="rtl"] h1,
 html[dir="rtl"] h2,
 html[dir="rtl"] h3,
 html[dir="rtl"] .nav__name,
-html[dir="rtl"] .store-badge__name,
 html[dir="rtl"] .stat__num,
 html[dir="rtl"] #lang-toggle {
-  font-family: "IBM Plex Sans Arabic", var(--font-display);
+  font-family: "Thmanyah Sans", var(--font-display);
+  font-weight: 700;
 }
 
 html[dir="rtl"] .hard {
@@ -394,55 +418,21 @@ html[dir="rtl"] .project__h3-note {
 .store-badge {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 8px 14px;
-  border-radius: 10px;
-  border: 1px solid #111;
-  background: #111;
-  text-decoration: none;
-  color: #fff;
+  line-height: 0;
 }
 
 .store-badge:hover {
-  opacity: 0.85;
+  opacity: 0.8;
 }
 
-.store-badge__icon {
-  width: 22px;
-  height: 22px;
-  flex: none;
+.store-badge__img {
+  height: 44px;
+  width: auto;
+  display: block;
 }
 
-.store-badge__text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.store-badge__eyebrow {
-  font-size: 0.58rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  opacity: 0.85;
-}
-
-.store-badge__name {
-  font-size: 0.95rem;
-  font-weight: 700;
-  font-family: var(--font-display);
-}
-
-.store-badge--sm {
-  padding: 7px 12px;
-}
-
-.store-badge--sm .store-badge__icon {
-  width: 18px;
-  height: 18px;
-}
-
-.store-badge--sm .store-badge__name {
-  font-size: 0.85rem;
+.store-badge--sm .store-badge__img {
+  height: 36px;
 }
 
 /* ---------- project grid ---------- */
